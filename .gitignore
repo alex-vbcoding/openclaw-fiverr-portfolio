@@ -1,0 +1,36 @@
+# API Keys and Secrets
+**/references/config.json
+**/references/*-config.json
+**/*.key
+**/*.pem
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Cache
+cache/
+*.cache
+
+# Personal notes (keep templates)
+notes.md
+TODO.md
+
+# Build artifacts
+dist/
+build/
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Keep example configs
+!**/references/config.json.example
